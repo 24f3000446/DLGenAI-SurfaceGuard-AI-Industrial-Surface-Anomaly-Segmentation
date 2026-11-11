@@ -1,0 +1,44 @@
+{
+  "os":  "Windows-10-10.0.26300-SP0",
+  "python":  "CPython 3.11.9",
+  "startedAt":  "2026-11-11T03:26:02.371330Z",
+  "program":  "c:\\Users\\sumit\\OneDrive\\Desktop\\Projects\\DLGenAI Project\\notebooks\\milestone-4.ipynb",
+  "codePath":  "c:\\Users\\sumit\\OneDrive\\Desktop\\Projects\\DLGenAI Project\\notebooks\\milestone-4.ipynb",
+  "codePathLocal":  "milestone-4.ipynb",
+  "git":  {
+    "remote":  "https://github.com/24f3000446/DLGenAI-SurfaceGuard-AI-Industrial-Surface-Anomaly-Segmentation.git",
+    "commit":  "d7400c554cb898afaed5ea4016fb276036ef8391"
+  },
+  "email":  "24f3000446@ds.study.iitm.ac.in",
+  "root":  "c:\\Users\\sumit\\OneDrive\\Desktop\\Projects\\DLGenAI Project\\notebooks",
+  "host":  "Sumit",
+  "executable":  "c:\\Users\\sumit\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "cpu_count":  20,
+  "cpu_count_logical":  28,
+  "gpu":  "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "287673675776",
+      "used":  "254126129152"
+    }
+  },
+  "memory":  {
+    "total":  "16869548032"
+  },
+  "cpu":  {
+    "model":  "Intel(R) Core(TM) i7-14700HX"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "memoryTotal":  "8585740288",
+      "cudaCores":  3072,
+      "architecture":  "Ada",
+      "uuid":  "GPU-a2a38806-3310-1d46-e722-cf80043e43e8",
+      "pciBusId":  "00000000:01:00.0"
+    }
+  ],
+  "cudaVersion":  "13.3",
+  "writerId":  "01a1c8a4-2289-73f5-8fcc-d919e9620f74"
+}
