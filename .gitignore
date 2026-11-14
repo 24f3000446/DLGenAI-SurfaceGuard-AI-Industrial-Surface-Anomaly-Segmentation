@@ -1,2 +1,8 @@
-/data
-/models
+data/
+wandb/
+*.pth
+*.pt
+submission*.csv
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
