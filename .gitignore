@@ -6,3 +6,5 @@ submission*.csv
 __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
+*setup*
+models/*check*
