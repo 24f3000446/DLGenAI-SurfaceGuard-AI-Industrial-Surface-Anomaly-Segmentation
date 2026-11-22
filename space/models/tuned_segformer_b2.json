@@ -1,0 +1,22 @@
+{
+  "defect_a": {
+    "thr": 0.5,
+    "min_area": 100,
+    "gate": 0.98
+  },
+  "defect_b": {
+    "thr": 0.4,
+    "min_area": 300,
+    "gate": 0.97
+  },
+  "defect_c": {
+    "thr": 0.3,
+    "min_area": 200,
+    "gate": 0.98
+  },
+  "defect_d": {
+    "thr": 0.3,
+    "min_area": 300,
+    "gate": 0.7
+  }
+}
